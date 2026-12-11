@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+librosa
+joblib
+matplotlib
+PyQt5
+PyAudio
+jupyter
